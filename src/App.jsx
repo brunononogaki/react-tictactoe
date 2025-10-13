@@ -115,7 +115,7 @@ function App() {
         )}
         <GameBoard onSelectSquare={handleSelectSquare} gameBoard={gameBoard} />
       </div>
-      <Log gameTurns={gameTurns} />
+      <Log gameTurns={gameTurns} playerNames={playerNames} />
     </>
   );
 }
